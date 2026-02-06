@@ -1,0 +1,30 @@
+Name: Ehiomhen Treasure
+
+Matric Number: 23CGO34059
+
+Machine Learning Algorithm Used: Gradient Boosting Classifier
+
+Model Persistence Method: Joblib
+
+Selected Features (15):
+  1. radius_mean
+  2. texture_mean
+  3. perimeter_mean
+  4. area_mean
+  5. smoothness_mean
+  6. compactness_mean
+  7. concavity_mean
+  8. concave_points_mean
+  9. symmetry_mean
+  10. radius_worst
+  11. texture_worst
+  12. perimeter_worst
+  13. area_worst
+  14. concavity_worst
+  15. concave_points_worst
+
+Live URL of Hosted Application: [To be deployed]
+
+GitHub Repository Link: https://github.com/treasurebby/BreastCancer_Project_TreasureEhiomhen_23CGO34059.git
+
+
